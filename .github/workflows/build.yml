@@ -28,7 +28,7 @@ jobs:
 
       - name: Build FREEVERSE-Autoradio.exe
         run: |
-          pyinstaller --noconsole --onefile --name FREEVERSE-Autoradio freeverse_autoradio.py
+          pyinstaller --noconsole --onefile --hidden-import=_cffi_backend --collect-all miniaudio --name FREEVERSE-Autoradio freeverse_autoradio.pypyinstaller --noconsole --onefile --hidden-import=_cffi_backend --collect-all miniaudio --name FREEVERSE-Autoradio freeverse_autoradio.py
 
       - name: Package Release ZIP
         shell: pwsh
