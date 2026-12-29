@@ -1,1 +1,2 @@
-miniaudio>=1.61 / pyinstaller>=6.10
+miniaudio>=1.61
+pyinstaller>=6.10
