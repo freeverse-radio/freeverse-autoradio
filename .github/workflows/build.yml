@@ -28,7 +28,7 @@ jobs:
 
       - name: Build FREEVERSE-Autoradio.exe (Nuitka standalone)
         run: |
-          python -m nuitka --standalone --assume-yes-for-downloads --msvc=latest --enable-plugin=tk-inter --windows-console-mode=disable --include-package=miniaudio --include-package-data=miniaudio --include-module=_cffi_backend --output-filename=FREEVERSE-Autoradio.exe --company-name="FREE'VERSE Radio" --product-name="FREE'VERSE Cockpit Autoradio" --file-description="Star Citizen Subspace Cockpit Radio Overlay" --file-version=1.1.4.0 --product-version=1.1.4.0 --output-dir=dist freeverse_autoradio.py
+          python -m nuitka --standalone --assume-yes-for-downloads --msvc=latest --enable-plugin=tk-inter --windows-console-mode=disable --include-module=miniaudio --include-module=_cffi_backend --output-filename=FREEVERSE-Autoradio.exe --company-name="FREE'VERSE Radio" --product-name="FREE'VERSE Cockpit Autoradio" --file-description="Star Citizen Subspace Cockpit Radio Overlay" --file-version=1.1.4.0 --product-version=1.1.4.0 --output-dir=dist freeverse_autoradio.py
 
       - name: Package Release ZIP
         shell: pwsh
