@@ -1,2 +1,4 @@
 miniaudio>=1.61
-pyinstaller>=6.10
+nuitka>=2.5
+ordered-set>=4.1.0
+zstandard>=0.23.0
