@@ -10,8 +10,9 @@ An ultra-compact (`520×28px`), always-on-top Windows overlay player for **[FREE
 
 ## Usage
 1. Download `FREEVERSE-Autoradio-Win64.zip` from [Releases](../../releases) (or run `python freeverse_autoradio.py` with Python 3.12 + `pip install miniaudio`).
-2. Extract `FREEVERSE-Autoradio.exe` and `autoradio_config.ini` into the same folder (e.g., `C:\FreeVerse-Autoradio\`).
-3. Drag the `⋮⋮` grip handle to position the bar over your cockpit HUD.
+2. Extract the full ZIP contents into one folder (e.g., `C:\FreeVerse-Autoradio\`) — keep `FREEVERSE-Autoradio.exe`, its runtime files, and `autoradio_config.ini` together.
+3. Double-click `FREEVERSE-Autoradio.exe` (first launch: click *More info → Run anyway* on Windows SmartScreen if shown, as this open-source indie release is unsigned).
+4. Drag the `⋮⋮` grip handle to position the bar over your cockpit HUD.
 
 ## License
 MIT License
